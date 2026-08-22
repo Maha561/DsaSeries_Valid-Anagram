@@ -50,5 +50,5 @@ public class Main {
     }
 }
 
-// tc
-// sc
+// TC = O(n log n)
+// SC = O(n)
